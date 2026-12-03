@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sohan Sahoo (Kshitish Sahoo) — Video &amp; Visual Editor | Odisha, India</title>
+  <meta name="description" content="Portfolio of Sohan Sahoo (Kshitish Sahoo), a video and visual editor based in Odisha, India specializing in cinematic cuts, short-form reels, color grading, and poster design." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Glows & Grain -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--amber"></div>
+    <div class="ambient-orb ambient-orb--cyan"></div>
+  </div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Sticky Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Sohan Sahoo Home">
+        <div class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#brandGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="24" y2="24">
+                <stop offset="0%" stop-color="#FBBF24" />
+                <stop offset="100%" stop-color="#22D3EE" />
+              </linearGradient>
+            </defs>
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sohan Sahoo</span>
+          <span class="brand-sub">aka Kshitish Sahoo · Odisha, IN</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#before-after" class="nav-link">Before/After</a>
+        <a href="#workflow" class="nav-link">Workflow</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Book an Edit</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#before-after" class="mobile-nav-link">Before/After</a>
+      <a href="#workflow" class="mobile-nav-link">Workflow</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Available for Projects · Odisha, India (Remote Worldwide)</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="accent-gradient">Cinematic Cuts, Clean Reels &amp; Visual Stories.</span>
+          </h1>
+
+          <p class="hero-subtext">
+            Hi, I’m <strong>Sohan Sahoo</strong> (also known as <strong>Kshitish Sahoo</strong>). I craft high-retention short-form reels &amp; shorts, rhythmic cinematic edits, rich color &amp; sound polish, and scroll-stopping posters &amp; thumbnails.
+          </p>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" id="heroWatchReelBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              Watch Showreel
+            </button>
+            <a href="#contact" class="btn btn-glass">
+              Book an Edit
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <strong>Reels &amp; Shorts</strong>
+              <span>Beat-synced hooks &amp; pacing</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>Color &amp; Sound</strong>
+              <span>Filmic LUTs, SFX &amp; polish</span>
+            </div>
+            <div class="hero-meta-item">
+              <strong>24–48h</strong>
+              <span>Fast creator turnaround</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right-side Featured Preview Card (Plays Real Reel Preview) -->
+        <div class="hero-preview-card">
+          <div class="preview-topbar">
+            <span class="rec-pill"><span class="rec-dot"></span> LIVE SHOWREEL</span>
+            <span>9:16 REEL · SOUND READY</span>
+          </div>
+
+          <div class="preview-frame" id="heroPreviewTrigger" role="button" tabindex="0" aria-label="Watch Sohan Sahoo Showreel with Sound">
+            <video id="heroPreviewVideo" src="kubota-puja-reel.mp4" autoplay muted loop playsinline preload="metadata"></video>
+
+            <div class="preview-overlay">
+              <div class="preview-hud-top">
+                <span>KUBOTA-PUJA-REEL.MP4</span>
+                <span id="heroTimecode">00:00:00:00</span>
+              </div>
+
+              <div class="preview-play-center" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px;">
+                  <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+              </div>
+
+              <div class="preview-hud-bottom">
+                <div>
+                  <div class="preview-caption-title">Featured Demo Showreel</div>
+                  <div class="preview-caption-sub">Click to watch full reel with sound &amp; chapters</div>
+                </div>
+                <span class="tool-pill tool-pill--amber">01:02</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-stats-row">
+            <div class="mini-stat">
+              <div class="mini-stat-label">STYLE</div>
+              <div class="mini-stat-val">Beat / Story</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-label">TOOLS</div>
+              <div class="mini-stat-val">CapCut · SFX</div>
+            </div>
+            <div class="mini-stat">
+              <div class="mini-stat-label">IG HANDLE</div>
+              <div class="mini-stat-val">@kshitishsahooo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FILTERABLE WORK / EDITS SHOWCASE -->
+    <section id="work">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Selected Edits &amp; Visuals</span>
+          <h2 class="section-title">Curated cuts built for retention &amp; atmosphere.</h2>
+          <p class="section-desc">
+            Filter by format or click any project card to watch the edit or inspect pacing notes, color pipeline, sound design, and tools used.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-tab active" data-filter="All">All</button>
+          <button type="button" class="filter-tab" data-filter="Reels & Shorts">Reels &amp; Shorts</button>
+          <button type="button" class="filter-tab" data-filter="Cinematic & Edits">Cinematic &amp; Edits</button>
+          <button type="button" class="filter-tab" data-filter="Posters & Visuals">Posters &amp; Visuals</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE BEFORE / AFTER COMPARISON SLIDER -->
+    <section id="before-after">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Color, Contrast &amp; Visual Polish</span>
+          <h2 class="section-title">Drag to compare Raw vs. Graded &amp; Edited.</h2>
+          <p class="section-desc">
+            Switch between grading and visual polish presets to inspect how flat footage or raw layouts transform into final delivery frames.
+          </p>
+        </div>
+
+        <div class="ba-wrapper">
+          <div class="ba-controls-col">
+            <div class="preset-list" id="presetList">
+              <!-- Populated by script.js -->
+            </div>
+
+            <div class="ba-notes-box">
+              <div class="ba-notes-heading" id="baNotesTitle">Grade &amp; Polish Breakdown</div>
+              <p class="ba-notes-text" id="baNotesDesc"></p>
+              <div class="ba-spec-tags" id="baSpecTags"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="ba-stage" id="baStage" tabindex="0" role="slider" aria-label="Before and After Comparison Slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+              <div class="ba-layer ba-layer-before" id="baBeforeLayer"></div>
+              <div class="ba-layer ba-layer-after" id="baAfterLayer"></div>
+
+              <span class="ba-label ba-label--before">RAW / UNGRADED</span>
+              <span class="ba-label ba-label--after">GRADED / EDITED</span>
+
+              <div class="ba-divider" id="baDivider">
+                <div class="ba-handle" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="ba-footer-meta">
+              <span>← Drag, swipe, or use arrow keys</span>
+              <span id="baPercentReadout">SPLIT: 50%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EDITING TOOLKIT & 4-STEP WORKFLOW -->
+    <section id="workflow">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Toolkit &amp; Process</span>
+          <h2 class="section-title">Fast, modern pipeline from raw clip to final export.</h2>
+          <p class="section-desc">
+            Combining nimble mobile &amp; desktop editors, graphic design tools, and AI-assisted visual polish for reliable turnarounds.
+          </p>
+        </div>
+
+        <div class="toolkit-grid">
+          <div class="tool-card">
+            <div class="tool-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                <path d="M10 9l5 3-5 3V9z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>CapCut</h3>
+              <p>Rhythmic cuts, keyframe speed ramps, dynamic captions &amp; hooks.</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon tool-icon--amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <path d="M21 15l-5-5L5 21"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>Canva</h3>
+              <p>Clean poster layouts, typography hierarchy &amp; high-CTR thumbnails.</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3>AI Visuals</h3>
+              <p>Smart cleanup, upscaling, background separation &amp; generative overlays.</p>
+            </div>
+          </div>
+
+          <div class="tool-card">
+            <div class="tool-icon tool-icon--amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <h3>Color &amp; Sound Polish</h3>
+              <p>Balanced skin tones, filmic contrast, risers, whooshes &amp; mix clarity.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="workflow-grid">
+          <div class="step-card">
+            <span class="step-num">STEP 01</span>
+            <h3>Brief &amp; Raw Footage</h3>
+            <p>Share your clips, reference mood, target aspect ratio (9:16, 16:9, or poster specs), and deadline.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 02</span>
+            <h3>Rough Cut &amp; Pacing</h3>
+            <p>Structure the hook, remove dead air, lock beat syncs, and establish narrative flow or visual hierarchy.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 03</span>
+            <h3>Color, Sound &amp; Polish</h3>
+            <p>Apply cohesive color grading, motion graphics, crisp subtitles, SFX layers, and light/texture polish.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">STEP 04</span>
+            <h3>Final Delivery</h3>
+            <p>Review revisions quickly and receive high-bitrate, platform-ready exports optimized for Instagram &amp; YouTube.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT & BOOKING SECTION -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Book an Edit</span>
+          <h2 class="section-title">Let’s cut your next reel, film, or visual drop.</h2>
+          <p class="section-desc">
+            Send a project brief below or reach out directly via email or Instagram DM. Based in Odisha, India—working with creators &amp; brands everywhere.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <form id="bookingForm" class="form-grid">
+              <div class="field">
+                <label for="clientName">Your Name</label>
+                <input class="input" type="text" id="clientName" name="clientName" placeholder="e.g., Aarav Patel" required />
+              </div>
+
+              <div class="field">
+                <label for="clientContact">Instagram Handle or Email</label>
+                <input class="input" type="text" id="clientContact" name="clientContact" placeholder="@yourhandle or you@email.com" required />
+              </div>
+
+              <div class="field">
+                <label for="projectType">Project Type</label>
+                <select class="select" id="projectType" name="projectType" required>
+                  <option value="Reels & Shorts Edit">Reels &amp; Shorts Edit</option>
+                  <option value="Cinematic Video / Montage">Cinematic Video / Montage</option>
+                  <option value="Poster / Thumbnail Design">Poster / Thumbnail Design</option>
+                  <option value="Color Grade & Sound Polish">Color Grade &amp; Sound Polish</option>
+                  <option value="Monthly Creator Retainer">Monthly Creator Retainer</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="budgetTurnaround">Turnaround / Budget Note</label>
+                <input class="input" type="text" id="budgetTurnaround" name="budgetTurnaround" placeholder="e.g., 48h turnaround · ₹1,500–₹3,000" />
+              </div>
+
+              <div class="field field-full">
+                <label for="projectBrief">Project Brief</label>
+                <textarea class="textarea" id="projectBrief" name="projectBrief" placeholder="Tell me about the footage length, vibe/reference links, captions needed, or poster theme..." required></textarea>
+              </div>
+
+              <div class="field-full form-submit-row">
+                <button type="submit" class="btn btn-primary">
+                  Send Booking Request
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+                <span class="reply-note">Typical reply within a few hours</span>
+              </div>
+            </form>
+
+            <div id="formSuccess" class="form-success" role="status" aria-live="polite">
+              <div class="form-success-heading">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                Brief Received — Ready to Edit!
+              </div>
+              <p id="formSuccessSummary" class="form-success-text"></p>
+              <div class="form-success-actions">
+                <a id="mailtoConfirmBtn" href="mailto:sohansahoo100@gmail.com" class="btn btn-primary btn-sm">Send via Email App</a>
+                <a href="https://instagram.com/kshitishsahooo" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">DM @kshitishsahooo</a>
+                <button type="button" id="resetFormBtn" class="btn btn-glass btn-sm">Submit Another Brief</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="direct-cards">
+            <div class="direct-box">
+              <div class="direct-box-header">
+                <div class="direct-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="direct-label">Direct Email</div>
+                  <div class="direct-value">sohansahoo100@gmail.com</div>
+                </div>
+              </div>
+              <div class="direct-actions">
+                <a href="mailto:sohansahoo100@gmail.com?subject=Edit%20Inquiry%20for%20Sohan%20Sahoo" class="btn btn-primary btn-sm">Email Now</a>
+                <button type="button" class="btn btn-glass btn-sm copy-btn" data-copy="sohansahoo100@gmail.com" data-default="Copy Email">
+                  Copy Email
+                </button>
+              </div>
+            </div>
+
+            <div class="direct-box">
+              <div class="direct-box-header">
+                <div class="direct-icon direct-icon--cyan">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </div>
+                <div>
+                  <div class="direct-label">Instagram DM</div>
+                  <div class="direct-value">@kshitishsahooo</div>
+                </div>
+              </div>
+              <div class="direct-actions">
+                <a href="https://instagram.com/kshitishsahooo" target="_blank" rel="noopener noreferrer" class="btn btn-cyan btn-sm">Open Instagram</a>
+                <button type="button" class="btn btn-glass btn-sm copy-btn" data-copy="@kshitishsahooo" data-default="Copy Handle">
+                  Copy Handle
+                </button>
+              </div>
+            </div>
+
+            <div class="direct-box direct-box--location">
+              <div class="location-eyebrow">LOCATION &amp; AVAILABILITY</div>
+              <div class="location-title">Odisha, India · IST (UTC+5:30)</div>
+              <p class="location-desc">
+                Open for one-off reels, YouTube shorts batches, cinematic edits, and poster/thumbnail commissions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-name footer-brand">Sohan Sahoo <span class="footer-aka">(Kshitish Sahoo)</span></div>
+        <div class="footer-meta">Video &amp; Visual Editor · Odisha, India</div>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:sohansahoo100@gmail.com" class="nav-link footer-link">sohansahoo100@gmail.com</a>
+        <span class="footer-sep">•</span>
+        <a href="https://instagram.com/kshitishsahooo" target="_blank" rel="noopener noreferrer" class="nav-link footer-link">@kshitishsahooo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SHOWREEL MODAL PLAYER (REAL VIDEO WITH SOUND) -->
+  <div class="modal-backdrop" id="showreelModal" role="dialog" aria-modal="true" aria-labelledby="showreelTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="showreelTitle" class="modal-title">Sohan Sahoo — Demo Showreel</h3>
+          <div class="modal-subtitle">kubota-puja-reel.mp4 · @kshitishsahooo</div>
+        </div>
+        <button type="button" class="modal-close" id="closeShowreelBtn" aria-label="Close Showreel Modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="reel-player-screen">
+          <video id="reelVideoPlayer" src="kubota-puja-reel.mp4" playsinline preload="metadata" controls></video>
+          <div id="reelErrorBox" class="reel-error-box" hidden>
+            <strong>Video load nahi hua!</strong>
+            <span>Check karein ki <code>kubota-puja-reel.mp4</code> usi folder me hai aur file H.264 MP4 format me hai.</span>
+          </div>
+        </div>
+
+        <div class="reel-controls">
+          <div class="reel-scrubber-row">
+            <button type="button" id="reelPlayPauseBtn" class="btn btn-primary btn-sm">
+              <span id="reelPlayIcon">Pause</span>
+            </button>
+            <button type="button" id="reelMuteBtn" class="btn btn-glass btn-sm">
+              <span id="reelMuteIcon">Sound: ON</span>
+            </button>
+            <input type="range" id="reelScrubber" class="reel-range" min="0" max="67" step="0.1" value="0" aria-label="Showreel Timeline Scrubber" />
+            <span id="reelTimeDisplay" class="font-mono reel-time">00:00 / 01:07</span>
+          </div>
+
+          <div class="chapter-pills" id="chapterPills">
+            <!-- Populated by script.js -->
+          </div>
+
+          <div class="reel-cta-bar">
+            <span class="reel-cta-note">Want pacing, SFX &amp; storytelling like this for your next reel?</span>
+            <div class="reel-cta-actions">
+              <a href="https://instagram.com/kshitishsahooo" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">DM @kshitishsahooo</a>
+              <button type="button" id="reelBookNowBtn" class="btn btn-cyan btn-sm">Book Similar Edit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT BREAKDOWN MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="pmCategory" class="font-mono pm-category"></span>
+          <h3 id="pmTitle" class="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="closeProjectModalBtn" aria-label="Close Project Breakdown">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="breakdown-grid">
+          <div>
+            <div class="breakdown-preview" id="pmVisual"></div>
+            <div class="pm-tools" id="pmTools"></div>
+          </div>
+
+          <div>
+            <div class="pm-meta-row">
+              <span id="pmVibe"></span>
+              <span>•</span>
+              <span id="pmTurnaround" class="pm-turnaround"></span>
+            </div>
+            <p id="pmSummary" class="pm-summary"></p>
+
+            <div class="breakdown-notes-list">
+              <div class="breakdown-note-item">
+                <strong>Pacing &amp; Cut Structure</strong>
+                <span id="pmPacing"></span>
+              </div>
+              <div class="breakdown-note-item">
+                <strong>Color &amp; Visual Polish</strong>
+                <span id="pmColor"></span>
+              </div>
+              <div class="breakdown-note-item">
+                <strong>Sound Design &amp; Mix</strong>
+                <span id="pmSound"></span>
+              </div>
+            </div>
+
+            <div class="pm-actions">
+              <button type="button" id="pmRequestSimilarBtn" class="btn btn-primary btn-sm">Request Similar Edit</button>
+              <a href="mailto:sohansahoo100@gmail.com" class="btn btn-glass btn-sm">Email sohansahoo100@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
